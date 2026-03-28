@@ -1,0 +1,32 @@
+<!-- views/students.hbs -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Estudiantes</title>
+</head>
+<body>
+  <h1>Lista de Estudiantes</h1>
+
+  <table border="1">
+    <tr>
+      <th>Nombre</th>
+      <th>Nota</th>
+    </tr>
+
+    {{#each students}}
+    <tr>
+      <td>{{name}}</td>
+      <td>
+        {{#if passed}}
+          ⭐ {{grade}}
+        {{else}}
+          {{grade}}
+        {{/if}}
+      </td>
+    </tr>
+    {{/each}}
+
+  </table>
+</body>
+</html>
